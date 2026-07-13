@@ -1,0 +1,657 @@
+{
+  "version": 1,
+  "provider": "karth",
+  "snapshotId": "20260712",
+  "capturedAt": "2026-07-12T14:52:10.781Z",
+  "complete": true,
+  "publicBasePath": "/assets/strr/api/karth/20260712",
+  "source": {
+    "apiBaseUrl": "https://karth.top/api/",
+    "consumerRepository": "https://github.com/pnthach95/KarthuriaApp",
+    "consumerCommit": "2a5cfdcf69c314e07e9ad787be995dbe59d3ec0a",
+    "fetchedEndpointPatterns": [
+      "chara.json",
+      "chara/{id}.json",
+      "dress.json"
+    ],
+    "note": "Raw API response bytes are preserved under versioned static paths. The renderable provider catalog remains /assets/strr/catalog.json.",
+    "sourceBackupManifestSha256": "ef606c2c908f90ce060260f84d6e2b99725381a7621b64365b940d0695b4a9b8"
+  },
+  "counts": {
+    "characters": 43,
+    "editions": 687,
+    "upstreamFiles": 45
+  },
+  "files": [
+    {
+      "path": "chara.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara.json",
+      "url": "https://karth.top/api/chara.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:13 GMT",
+        "etag": "W/\"66fa4cf0-2043\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 8259,
+      "sha256": "17329f70504a1d080c06f0f9ae9e36ffcba26764f1953949c2c8f335bd3bea5b"
+    },
+    {
+      "path": "chara/101.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/101.json",
+      "url": "https://karth.top/api/chara/101.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:14 GMT",
+        "etag": "W/\"66fa4cf0-abf\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2751,
+      "sha256": "3b239d57e04d12e675efa5bf12764a5138ba55ff5d391b0c257941e4f31f3e55"
+    },
+    {
+      "path": "chara/102.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/102.json",
+      "url": "https://karth.top/api/chara/102.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:14 GMT",
+        "etag": "W/\"66fa4cf0-b40\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2880,
+      "sha256": "2980bc24729514f4ca3f82accc5d29bd478817d5acf3e1cb9aad0c88bd2b9ee0"
+    },
+    {
+      "path": "chara/103.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/103.json",
+      "url": "https://karth.top/api/chara/103.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:14 GMT",
+        "etag": "W/\"66fa4cf0-adc\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2780,
+      "sha256": "d17bf65a6ea286cfefb1823867dde872fed9a2fae1b1d8f8e4411de92cfe3e1a"
+    },
+    {
+      "path": "chara/104.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/104.json",
+      "url": "https://karth.top/api/chara/104.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:14 GMT",
+        "etag": "W/\"66fa4cf0-b71\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2929,
+      "sha256": "078252302603b7f395944b39f3a6b759bad9dd175daeca2f9e696327317049b1"
+    },
+    {
+      "path": "chara/105.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/105.json",
+      "url": "https://karth.top/api/chara/105.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:15 GMT",
+        "etag": "W/\"66fa4cf0-af7\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2807,
+      "sha256": "f673862e7e8421896e99cb2d5e5f498017d5ee864c58cc97967def146f56fbc7"
+    },
+    {
+      "path": "chara/106.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/106.json",
+      "url": "https://karth.top/api/chara/106.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:15 GMT",
+        "etag": "W/\"66fa4cf0-b37\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2871,
+      "sha256": "ded2c3ec94c1021a581ba1730c0aa567053a2d4c4a9903befc1a779bc80b8cf5"
+    },
+    {
+      "path": "chara/107.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/107.json",
+      "url": "https://karth.top/api/chara/107.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:15 GMT",
+        "etag": "W/\"66fa4cf0-ae3\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2787,
+      "sha256": "7e33f55a5303cb9d467993c4c6e0ba4e5a8f89634e7723bc533e0e9d5bc15a30"
+    },
+    {
+      "path": "chara/108.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/108.json",
+      "url": "https://karth.top/api/chara/108.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:15 GMT",
+        "etag": "W/\"66fa4cf0-add\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2781,
+      "sha256": "cfb24540ce50de90cb7bb86073e07deeb0dc61bf25f6cd118678e2cc92813a63"
+    },
+    {
+      "path": "chara/109.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/109.json",
+      "url": "https://karth.top/api/chara/109.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:15 GMT",
+        "etag": "W/\"66fa4cf0-b70\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2928,
+      "sha256": "01d9152bfa1da4f0fb1c258820de36411a0a2efa32b605481b61d0e5d95e15a0"
+    },
+    {
+      "path": "chara/201.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/201.json",
+      "url": "https://karth.top/api/chara/201.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:15 GMT",
+        "etag": "W/\"66fa4cf0-ae8\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2792,
+      "sha256": "8f06cf03ee8f23429fe62bb73cc6c60bc2cb1df40e7d298fcc4eaa7fdcdb87ff"
+    },
+    {
+      "path": "chara/202.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/202.json",
+      "url": "https://karth.top/api/chara/202.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:15 GMT",
+        "etag": "W/\"66fa4cf0-b9f\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2975,
+      "sha256": "d3998c91ed2ffee0b3c5de2ec9341d949906d3e9555803ee051c65babc9c7606"
+    },
+    {
+      "path": "chara/203.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/203.json",
+      "url": "https://karth.top/api/chara/203.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:15 GMT",
+        "etag": "W/\"66fa4cf0-a42\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2626,
+      "sha256": "032cafe3f8616e3fe6f7fea33da4a04ef617dc67056ecd6c85efb5552f2f78ae"
+    },
+    {
+      "path": "chara/204.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/204.json",
+      "url": "https://karth.top/api/chara/204.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:15 GMT",
+        "etag": "W/\"66fa4cf0-aaf\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2735,
+      "sha256": "8d038968432b961f207d574c672d1d35142229aa9905eb1436dab83f48e4fc60"
+    },
+    {
+      "path": "chara/205.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/205.json",
+      "url": "https://karth.top/api/chara/205.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:15 GMT",
+        "etag": "W/\"66fa4cf0-a7c\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2684,
+      "sha256": "5c60c16afe1669888b286d0ac60630aa9db3b60f7d01e17de5603a11d86a0194"
+    },
+    {
+      "path": "chara/301.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/301.json",
+      "url": "https://karth.top/api/chara/301.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:16 GMT",
+        "etag": "W/\"66fa4cf0-b00\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2816,
+      "sha256": "d632dc866e26d47d4c2b8b7c1f76c237801787436960d84a01bdd9451f2ee59b"
+    },
+    {
+      "path": "chara/302.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/302.json",
+      "url": "https://karth.top/api/chara/302.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:16 GMT",
+        "etag": "W/\"66fa4cf0-b99\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2969,
+      "sha256": "21ac50aec9729228b68f3ebba65a2078be52e2614713d5aacf23b5252a28582b"
+    },
+    {
+      "path": "chara/303.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/303.json",
+      "url": "https://karth.top/api/chara/303.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:16 GMT",
+        "etag": "W/\"66fa4cf0-c83\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 3203,
+      "sha256": "8df8075e366bf1827758ea74e96ad33b41ba8e4886fcfb4e9f3e7724fa980c49"
+    },
+    {
+      "path": "chara/304.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/304.json",
+      "url": "https://karth.top/api/chara/304.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:16 GMT",
+        "etag": "W/\"66fa4cf0-b68\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2920,
+      "sha256": "2464bd3f8490301ae98605ae5c803aa4d4ed1d1aced8d4646bb6fe00917b319c"
+    },
+    {
+      "path": "chara/305.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/305.json",
+      "url": "https://karth.top/api/chara/305.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:16 GMT",
+        "etag": "W/\"66fa4cf0-be1\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 3041,
+      "sha256": "7ab8b72d8a3a2f51f44c809ae9e2d6fb599e462db9f78f6ee197fc92d7da2d18"
+    },
+    {
+      "path": "chara/401.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/401.json",
+      "url": "https://karth.top/api/chara/401.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:16 GMT",
+        "etag": "W/\"66fa4cf0-a75\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2677,
+      "sha256": "44dbf99d4f6a5d2c57ed0c2c23d7f06e3d7bf237c3213a48e90784b9a40df19f"
+    },
+    {
+      "path": "chara/402.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/402.json",
+      "url": "https://karth.top/api/chara/402.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:16 GMT",
+        "etag": "W/\"66fa4cf0-ad3\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2771,
+      "sha256": "72038af00efe1a6771a511dcb278b694f504da557262beb6333b2b24494d50a4"
+    },
+    {
+      "path": "chara/403.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/403.json",
+      "url": "https://karth.top/api/chara/403.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:16 GMT",
+        "etag": "W/\"66fa4cf0-bd7\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 3031,
+      "sha256": "b7808952ddc2b48529c4a3cd416d2f536c38c281a3941d8400463a0ea75fbc17"
+    },
+    {
+      "path": "chara/404.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/404.json",
+      "url": "https://karth.top/api/chara/404.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:16 GMT",
+        "etag": "W/\"66fa4cf0-c19\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 3097,
+      "sha256": "5e1bc1f17ebbdd32e1844020b53efbec5200d92af298b0d5aedf8f6bc757ec36"
+    },
+    {
+      "path": "chara/405.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/405.json",
+      "url": "https://karth.top/api/chara/405.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:16 GMT",
+        "etag": "W/\"66fa4cf0-b1c\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2844,
+      "sha256": "e0871a17b01c457f2e86aad6f59d92986f648e8d24e731de7fb5b197c7f048a0"
+    },
+    {
+      "path": "chara/406.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/406.json",
+      "url": "https://karth.top/api/chara/406.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:16 GMT",
+        "etag": "W/\"66fa4cf0-a4f\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2639,
+      "sha256": "1db35270bf803c7874c6065676f48f5aeef457b10e19803790914fdffb38f859"
+    },
+    {
+      "path": "chara/407.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/407.json",
+      "url": "https://karth.top/api/chara/407.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:16 GMT",
+        "etag": "W/\"66fa4cf0-a89\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2697,
+      "sha256": "b91b05676c4ba6eeb7b991a4cca97c68d08c3ede2a01b6379438ca0f44b8bd4a"
+    },
+    {
+      "path": "chara/408.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/408.json",
+      "url": "https://karth.top/api/chara/408.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:17 GMT",
+        "etag": "W/\"66fa4cf0-af1\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2801,
+      "sha256": "f4fd3fdadad88def806b06975e588f685f9216a561751c2ae07b88a584794a7c"
+    },
+    {
+      "path": "chara/409.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/409.json",
+      "url": "https://karth.top/api/chara/409.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:17 GMT",
+        "etag": "W/\"66fa4cf0-a61\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2657,
+      "sha256": "3a53e2379eb45dbdcd64a3fe4b75685ca3f2e31e48a285ff2d7b117631c8e4b8"
+    },
+    {
+      "path": "chara/410.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/410.json",
+      "url": "https://karth.top/api/chara/410.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:17 GMT",
+        "etag": "W/\"66fa4cf0-a6f\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2671,
+      "sha256": "f0fb76e48cb9326d1d0ecae4ed759b68a4b98fc9fa9b30cc30fc43ef85cbd021"
+    },
+    {
+      "path": "chara/501.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/501.json",
+      "url": "https://karth.top/api/chara/501.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:17 GMT",
+        "etag": "W/\"66fa4cf0-b2b\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2859,
+      "sha256": "db65c252072727dd7f87efb9a4f9955255ac967d179c957511635d0012f11df8"
+    },
+    {
+      "path": "chara/502.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/502.json",
+      "url": "https://karth.top/api/chara/502.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:17 GMT",
+        "etag": "W/\"66fa4cf0-a87\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2695,
+      "sha256": "67260d41630428a94bc03eaf70610f963ed4514d5351ee411cd33c47ce85afe1"
+    },
+    {
+      "path": "chara/503.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/503.json",
+      "url": "https://karth.top/api/chara/503.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:17 GMT",
+        "etag": "W/\"66fa4cf0-a9e\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 2718,
+      "sha256": "9017ec68dc85ca007809fa86e25d471bc2e0f589f5c108d0b1a79e58e4a45f0b"
+    },
+    {
+      "path": "chara/801.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/801.json",
+      "url": "https://karth.top/api/chara/801.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:17 GMT",
+        "etag": "W/\"66fa4cf0-3bd\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 957,
+      "sha256": "9a5af1eae5c92711b557d9f332992991341ebaddd125c3f9677a714719416e98"
+    },
+    {
+      "path": "chara/802.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/802.json",
+      "url": "https://karth.top/api/chara/802.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:17 GMT",
+        "etag": "W/\"66fa4cf0-3b1\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 945,
+      "sha256": "411db2583b637363783ac5865f4aa0654197f060ecdacbce307a5710339aaa83"
+    },
+    {
+      "path": "chara/803.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/803.json",
+      "url": "https://karth.top/api/chara/803.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:17 GMT",
+        "etag": "W/\"66fa4cf0-3c8\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 968,
+      "sha256": "1aeb58aa5b8deeac842df5e80ba382a88e5e938f7eb5311f93f111996a9114d9"
+    },
+    {
+      "path": "chara/804.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/804.json",
+      "url": "https://karth.top/api/chara/804.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:17 GMT",
+        "etag": "W/\"66fa4cf0-3aa\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 938,
+      "sha256": "5bdee2bd1bd133e2c8b8cf42eca2f23b94b595979360b9719a7374dac806ffbc"
+    },
+    {
+      "path": "chara/901.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/901.json",
+      "url": "https://karth.top/api/chara/901.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:18 GMT",
+        "etag": "W/\"66fa4cf0-4c9\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 1225,
+      "sha256": "a487ecd676017d61d4d0eedcbb20e65b9b267a3e13478540fa02031cbfaab776"
+    },
+    {
+      "path": "chara/902.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/902.json",
+      "url": "https://karth.top/api/chara/902.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:18 GMT",
+        "etag": "W/\"66fa4cf0-4eb\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 1259,
+      "sha256": "b682f72748d7d5a5efbf7a4c253188029c1db80a7ad60e8373239c555a91897e"
+    },
+    {
+      "path": "chara/903.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/903.json",
+      "url": "https://karth.top/api/chara/903.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:18 GMT",
+        "etag": "W/\"66fa4cf0-4f2\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 1266,
+      "sha256": "abe40e8dc66642b19fb8b266378f927028ae9c4fb07a283bff00bbeac444d307"
+    },
+    {
+      "path": "chara/904.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/904.json",
+      "url": "https://karth.top/api/chara/904.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:18 GMT",
+        "etag": "W/\"66fa4cf0-533\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 1331,
+      "sha256": "cbdf5b70d42c0be3653d511e7720dd547526c97d2b093025f43bcc3094358999"
+    },
+    {
+      "path": "chara/905.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/905.json",
+      "url": "https://karth.top/api/chara/905.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:18 GMT",
+        "etag": "W/\"66fa4cf0-4b5\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 1205,
+      "sha256": "1514b9f1a041af932c30d5b8f48311b34b21b49ad9728c47abb9eebade72b7d2"
+    },
+    {
+      "path": "chara/906.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/906.json",
+      "url": "https://karth.top/api/chara/906.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:18 GMT",
+        "etag": "W/\"66fa4cf0-4f0\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 1264,
+      "sha256": "b71855f37de57b5d06533addf234e9b69ca0eeeb4380dff4727a27db1bc88e7f"
+    },
+    {
+      "path": "chara/907.json",
+      "publicPath": "/assets/strr/api/karth/20260712/chara/907.json",
+      "url": "https://karth.top/api/chara/907.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:18 GMT",
+        "etag": "W/\"66fa4cf0-4f4\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:08 GMT"
+      },
+      "bytes": 1268,
+      "sha256": "5e0bb0e7bb4204a64d2530069d0ea0b9a39c167cd00dac285b0c95aefde71e91"
+    },
+    {
+      "path": "dress.json",
+      "publicPath": "/assets/strr/api/karth/20260712/dress.json",
+      "url": "https://karth.top/api/dress.json",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Sun, 12 Jul 2026 14:52:13 GMT",
+        "etag": "W/\"66fa4ced-740b2\"",
+        "last-modified": "Mon, 30 Sep 2024 07:02:05 GMT"
+      },
+      "bytes": 475314,
+      "sha256": "ea3cdd30aca0ae6652e4fc12a1832e56835fd16550a797d6652da8eaf80a7ec9"
+    }
+  ]
+}
